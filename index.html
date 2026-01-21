@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        function displayDate() {
+            var d = new Date();
+            document.getElementById("txtDate").value = d.toLocaleDateString();
+        }
+
+        function calculateFactorial() {
+            var n = prompt("Enter a number to calculate its factorial:");
+            var fact = 1;
+
+            for (var i = 1; i <= n; i++) {
+                fact = fact * i;
+            }
+
+            alert("The factorial of " + n + " is " + fact);
+        }
+    </script>
+</head>
+
+<body>
+
+    <input type="button" value="Display Date" onclick="displayDate()">
+    <input type="text" id="txtDate">
+    <input type="button" value="Calculate Factorial" onclick="calculateFactorial()">
+
+</body>
+</html>
